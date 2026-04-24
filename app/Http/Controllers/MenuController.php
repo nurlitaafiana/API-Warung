@@ -2,17 +2,17 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Warung;
+use App\Models\Menu;
 use Illuminate\Http\Request;
 
-class WarungController extends Controller
+class MenuController extends Controller
 {
     /**
      * Display a listing of the resource.
      */
     public function index()
     {
-        $data = Warung::all(); //mengambil semua data
+        $data = Menu::all(); //mengambil semua data
 
         return response() ->json($data); //mengembalikan data dalam bentuk JSON
     }
@@ -22,7 +22,7 @@ class WarungController extends Controller
      */
     public function store(Request $request)
     {
-        $data = Warung::create([
+        $data = Menu::create([
             'Nama' => $request->Nama,
             'Harga' => $request->Harga,
         ]);
@@ -36,7 +36,7 @@ class WarungController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Warung $warung)
+    public function show(Menu $menu)
     {
         //
     }
@@ -44,7 +44,7 @@ class WarungController extends Controller
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, Warung $warung)
+    public function update(Request $request, Menu $menu)
     {
         //
     }
@@ -54,7 +54,7 @@ class WarungController extends Controller
      */
     public function destroy($id)
     {
-        $data = Warung::find($id);
+        $data = Menu::find($id);
 
         // 👇 ini sengaja aku kasih, tapi coba kamu pikirin kenapa ini penting
         if (!$data) {

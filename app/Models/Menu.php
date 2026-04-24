@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class Warung extends Model
+class Menu extends Model
 {
     use HasFactory;
     protected $table = 'table_menu';
